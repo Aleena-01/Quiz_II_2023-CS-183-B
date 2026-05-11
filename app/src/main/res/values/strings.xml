@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Complaint Portal</string>
+    <string name="welcome_title">University Complaint Portal</string>
+    <string name="welcome_subtitle">We are here to help you resolve your issues quickly.</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="register_now">Register Now</string>
+    <string name="no_complaints_found">No Complaints Found</string>
+    <string name="empty_message">You haven\'t submitted any complaints yet. Your voice matters!</string>
+    <string name="complaint_details">Complaint Details</string>
+    <string name="student_name_label">Student Name</string>
+    <string name="roll_number_label">Roll Number</string>
+    <string name="complaint_title_label">Complaint Title</string>
+    <string name="category_label">Category</string>
+    <string name="priority_label">Priority</string>
+    <string name="description_label">Description</string>
+    <string name="back_to_list">Back to List</string>
+    <string name="status_pending">Status: Pending</string>
+    <string name="new_complaint">New Complaint</string>
+    <string name="submitting">Submitting...</string>
+    <string name="success_message">Your complaint has been registered successfully!</string>
+    <string name="error_fill_fields">Please fill all required fields.</string>
+</resources>
